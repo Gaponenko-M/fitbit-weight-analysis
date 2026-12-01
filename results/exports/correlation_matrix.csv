@@ -1,0 +1,8 @@
+,TotalSteps,TotalDistance,VeryActiveMinutes,Total_Active_Minutes,SedentaryMinutes,Calories,Sleep_Hours
+TotalSteps,1.0,0.983,0.664,0.704,-0.189,0.562,-0.19
+TotalDistance,0.983,1.0,0.676,0.649,-0.152,0.625,-0.177
+VeryActiveMinutes,0.664,0.676,1.0,0.322,-0.103,0.612,-0.088
+Total_Active_Minutes,0.704,0.649,0.322,1.0,-0.345,0.413,-0.069
+SedentaryMinutes,-0.189,-0.152,-0.103,-0.345,1.0,-0.031,-0.601
+Calories,0.562,0.625,0.612,0.413,-0.031,1.0,-0.032
+Sleep_Hours,-0.19,-0.177,-0.088,-0.069,-0.601,-0.032,1.0
